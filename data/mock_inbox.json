@@ -1,0 +1,46 @@
+[
+  {
+    "conversation_id": "conv-1001",
+    "received_time": "2026-11-15T09:30:00Z",
+    "subject": "[REQ-1001] Packet Loss Investigation - Core Router 04",
+    "from": "vendor-support@partner-net.example",
+    "original_sender": "vendor-support@partner-net.example",
+    "representing_sender": "",
+    "to": ["support-ops@example.com"],
+    "cc": ["tier2-ops@example.com"],
+    "body": "Hello Team,\n\nCould you please update us on the below issue regarding packet loss on Core Router 04?\n\nRegards,\nPartner Support\n\n-----Original Message-----\nFrom: support-ops@example.com\nSent: 2026-11-14 14:00\nSubject: [REQ-1001] Packet Loss Investigation\n\nInitial ticket opened for packet loss investigation."
+  },
+  {
+    "conversation_id": "conv-1002",
+    "received_time": "2026-11-15T10:15:00Z",
+    "subject": "[REQ-1002] Pending Vendor Confirmation - Gateway Timeout",
+    "from": "support-ops@example.com",
+    "original_sender": "ops-engineer@example.com",
+    "representing_sender": "support-ops@example.com",
+    "to": ["gateway-team@partner-net.example"],
+    "cc": ["incident-manager@example.com"],
+    "body": "Hi Team,\n\nWe are still awaiting confirmation on the gateway timeout remediation steps.\n\nBest regards,\nOperations Team"
+  },
+  {
+    "conversation_id": "conv-1003",
+    "received_time": "2026-11-15T11:00:00Z",
+    "subject": "[REQ-1003] Service Restored - Regional DNS",
+    "from": "alerts@monitoring.example",
+    "original_sender": "alerts@monitoring.example",
+    "representing_sender": "",
+    "to": ["support-ops@example.com"],
+    "cc": [],
+    "body": "Automated Notification: Service restored for Regional DNS. Verification checks passed."
+  },
+  {
+    "conversation_id": "conv-1004",
+    "received_time": "2026-11-15T11:45:00Z",
+    "subject": "[REQ-1004] High Priority Outage - Manual Handling Required",
+    "from": "vendor-support@partner-net.example",
+    "original_sender": "vendor-support@partner-net.example",
+    "representing_sender": "",
+    "to": ["support-ops@example.com"],
+    "cc": ["vip-escalation@example.com"],
+    "body": "Please update us on the below issue as soon as possible."
+  }
+]
